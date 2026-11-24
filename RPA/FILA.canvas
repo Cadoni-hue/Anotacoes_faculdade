@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"a1fd79c50fc8195f","type":"text","text":"Robo Consumidor\naquele  que envia o dado\n","x":-520,"y":-56,"width":250,"height":96},
+		{"id":"a8266bd9afa7bf79","type":"text","text":"Fila \narmazena as tarefas\nfirst in, first out","x":-160,"y":-56,"width":250,"height":96},
+		{"id":"d4d45c7be3820dfe","type":"text","text":"Robo Consumidor\npega os dados e processa de acordo com a regra de negocio","x":180,"y":-56,"width":250,"height":96}
+	],
+	"edges":[
+		{"id":"2ba8312680cf98f5","fromNode":"a1fd79c50fc8195f","fromSide":"right","toNode":"a8266bd9afa7bf79","toSide":"left"},
+		{"id":"2ec0b440ba8434d6","fromNode":"a8266bd9afa7bf79","fromSide":"right","toNode":"d4d45c7be3820dfe","toSide":"left"},
+		{"id":"c2a40808a8497c68","fromNode":"a8266bd9afa7bf79","fromSide":"left","toNode":"a1fd79c50fc8195f","toSide":"right"},
+		{"id":"67c559a20101b7f2","fromNode":"d4d45c7be3820dfe","fromSide":"left","toNode":"a8266bd9afa7bf79","toSide":"right"}
+	]
+}
