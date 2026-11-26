@@ -11,10 +11,17 @@
             "id": "8420fdfdcca8177c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nova aba"
+              "type": "canvas",
+              "state": {
+                "file": "RoadMap-engenharia/roadmap-engenharia-arquitetura-software.canvas",
+                "viewState": {
+                  "x": 2090,
+                  "y": 810.0000000000001,
+                  "zoom": -2.011972641666076
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "roadmap-engenharia-arquitetura-software"
             }
           }
         ]
@@ -181,14 +188,17 @@
       "daily-notes:Abrir a nota de hoje": false,
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
-      "bases:Criar nova base": false
+      "bases:Criar nova base": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "718764314795376c",
+  "active": "8420fdfdcca8177c",
   "lastOpenFiles": [
-    "Livros_pdf/NET.pdf",
-    "RoadMap-engenharia/roadmap-engenharia-arquitetura-software.canvas",
     "RoadMap-engenharia/roadmap-engenharia-arquitetura-software.md",
+    "RoadMap-engenharia/roadmap-engenharia-arquitetura-software.canvas",
+    "Livros_pdf/NET.pdf",
     "RoadMap-engenharia",
     "Road Map.canvas",
     "Materiais.md",

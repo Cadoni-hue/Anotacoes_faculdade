@@ -29,7 +29,7 @@ Para entender "como o sistema funciona por baixo".
 
 **Vídeos**
 - 🇺🇸 [CS50](https://www.youtube.com/@cs50): aulas sobre como a internet funciona e fundamentos.
-- 🇺🇸 [Hussein Nasser](https://www.youtube.com/@hnasser): redes, HTTP, bancos de dados e proxies.
+- 🇺🇸 [Hussein Nasser](https://www.youtube.com/@hnasr/videos): redes, HTTP, bancos de dados e proxies.
 - 🇧🇷 [Fábio Akita (Akitando)](https://www.youtube.com/@Akitando): episódios sobre como computadores, redes e a web funcionam.
 
 **Prática**
