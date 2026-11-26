@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "RPA/Processos.md",
+                "file": "Engenharia de Software/Linux Basico.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Processos"
+              "title": "Linux Basico"
             }
           }
         ]
@@ -190,8 +190,9 @@
   },
   "active": "e3d3c1195379b5d9",
   "lastOpenFiles": [
-    "Engenharia de Software/Arquitetura de Software.md",
     "RPA/Processos.md",
+    "Engenharia de Software/Linux Basico.md",
+    "Engenharia de Software/Arquitetura de Software.md",
     "Sem título.base",
     "Conceitos e Praticas CLOUD/Monitoramento Logg e Observabilidade.md",
     "RPA/FILA.canvas",
