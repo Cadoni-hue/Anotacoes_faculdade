@@ -4,24 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ca7a97fc11cad313",
+        "id": "437dc5fcece0f6e9",
         "type": "tabs",
         "children": [
           {
-            "id": "8420fdfdcca8177c",
+            "id": "3afb4a9b11d76081",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "RoadMap-engenharia/roadmap-engenharia-arquitetura-software.canvas",
-                "viewState": {
-                  "x": 2090,
-                  "y": 810.0000000000001,
-                  "zoom": -2.011972641666076
-                }
+                "file": "Analise_e_modelagem_de_sistemas/Live Revisao.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "roadmap-engenharia-arquitetura-software"
+              "icon": "lucide-file",
+              "title": "Live Revisao"
             }
           }
         ]
@@ -102,7 +99,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "RPA/Processos.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -121,7 +117,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "RPA/Processos.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -164,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "RPA/Processos.md",
+                "file": "Bem-vindo.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -194,18 +189,23 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "8420fdfdcca8177c",
+  "active": "3afb4a9b11d76081",
   "lastOpenFiles": [
+    "Analise_e_modelagem_de_sistemas/LIVE.md",
+    "Analise_e_modelagem_de_sistemas/Data Warehousing.md",
+    "Analise_e_modelagem_de_sistemas/Live Revisao.md",
+    "Livros_pdf/NET.pdf",
     "RoadMap-engenharia/roadmap-engenharia-arquitetura-software.md",
     "RoadMap-engenharia/roadmap-engenharia-arquitetura-software.canvas",
-    "Livros_pdf/NET.pdf",
+    "RPA/Processos.md",
+    "RPA/FILA.canvas",
+    "Engenharia de Software/Linux Basico.md",
     "RoadMap-engenharia",
     "Road Map.canvas",
     "Materiais.md",
     "Engenharia de Software/Arquitetura de Software.md",
     "Engenharia de Software/Sem título.md",
     "Livros_pdf",
-    "Analise_e_modelagem_de_sistemas/Data Warehousing.md",
     "workspace.json",
     "RPA/Email e API REST.md",
     "Engenharia de Software",
