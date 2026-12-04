@@ -22,7 +22,7 @@
   "syncMethod": "merge",
   "rebaseAutoStash": "enabled",
   "mergeStrategy": "none",
-  "customMessageOnAutoBackup": false,
+  "customMessageOnAutoBackup": true,
   "autoBackupAfterFileChange": false,
   "treeStructure": false,
   "gitServerPasswordSecret": "",
